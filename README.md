@@ -1,6 +1,6 @@
 # os
 
-Configuration for Operatng Systems.
+Configuration for Operating Systems.
 
 ## server
 
